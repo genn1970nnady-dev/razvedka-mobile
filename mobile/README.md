@@ -11,3 +11,16 @@
 Проект собирается полностью на устройстве Android (архитектура ARM64) без использования ПК.
 ```bash
 ./build-termux.sh
+
+## Сборка APK
+
+Исходники приложения лежат в `mobile/`. Актуальный офлайн-интерфейс — `mobile/assets/index.html` (генерируется из `fireprom-razvedka` через `make_preview.py`).
+
+~~~bash
+cd mobile
+./build-termux.sh
+~~~
+
+Результат: `mobile/razvedka-1.0.0.apk`.
+
+Основной репозиторий с бэкендом и генератором UI: `https://github.com/genn1970nnady-dev/fireprom-razvedka.git`
