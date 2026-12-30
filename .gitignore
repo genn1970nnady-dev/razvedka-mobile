@@ -2,3 +2,4 @@ mobile/build/
 *.keystore
 *.jks
 *.apk
+*.zip

@@ -1,0 +1,16 @@
+# Бинарники и сборки
+build/
+*.apk
+*.idsig
+*.keystore
+decompiled/
+
+# Временные скрипты (оставляем только финальные, если нужно)
+fix_*.py
+inject_all.py
+inject_api.py
+super_inject.py
+final_patch.py
+parsing_inject.py
+perfect_inject.py
+pure_inject.py
